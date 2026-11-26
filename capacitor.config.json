@@ -1,0 +1,9 @@
+{
+  "appId": "com.ashaif.skyrise",
+  "appName": "SKYRISE",
+  "webDir": "www",
+  "server": {
+    "url": "https://skyrise-gaming.onrender.com",
+    "cleartext": false
+  }
+}
